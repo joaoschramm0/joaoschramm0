@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 732" width="840" height="732" role="img" aria-label="João Schramm — Beyond the Query">
+  <style>
+    .m { font-family: 'DejaVu Sans Mono', ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; font-size: 13px; font-style: normal; font-weight: 400; white-space: pre; }
+    .b { font-weight: 700; }
+    .u { text-decoration: underline; }
+    .frame { stroke: #484f58; stroke-width: 1; fill: none; }
+  </style>
+  <rect x="0.5" y="0.5" width="839" height="731" rx="10" fill="#0d1117" stroke="#30363d"/>
+  <rect x="20" y="22" width="800" height="688" rx="8" class="frame"/>
+  <rect x="34" y="13" width="164.6" height="18" fill="#0d1117"/>
+  <text x="42" y="26" class="m" fill="#8b949e">joaoschramm0@github</text>
+  <rect x="766.5" y="13" width="39.5" height="18" fill="#0d1117"/>
+  <text x="798" y="26" text-anchor="end" class="m" fill="#8b949e">zsh</text>
+  <text x="120.2" y="56" class="m" fill="#b5f566">9B&amp;&amp;&amp;&amp;BBB99#GM</text>
+  <text x="88.9" y="76" class="m" fill="#b5f566">SB&amp;&amp;&amp;&amp;&amp;&amp;&amp;BBBBB99##SGM2</text>
+  <text x="73.3" y="96" class="m" fill="#b5f566">SBBBBB999#####SSSSSSSGHM32</text>
+  <text x="65.5" y="116" class="m" fill="#b5f566">#9999######SSSSSSSGGGHHHMh32r</text>
+  <text x="57.6" y="136" class="m" fill="#b5f566">GS###SGGHMh333333hMMMMHHMMh35Ar</text>
+  <text x="57.6" y="156" class="m" fill="#b5f566">GSSGHM32Asr;:::;isX25333hhh35As;</text>
+  <text x="49.8" y="176" class="m" fill="#b5f566">hGGHh32ss;..&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;;rX2555552As;</text>
+  <text x="49.8" y="196" class="m" fill="#b5f566">hMMh5AXr:..&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;iXA2222AXs;.</text>
+  <text x="49.8" y="216" class="m" fill="#b5f566">3h352XXi:..i&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;XAA22AAXr;.</text>
+  <text x="57.6" y="236" class="m" fill="#b5f566">555AAXsi;iA55&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;S55222AXsi:.</text>
+  <text x="57.6" y="256" class="m" fill="#b5f566">A222AAAXXA3MHS#9BB&amp;&amp;B#Hh35AAXr;.</text>
+  <text x="65.5" y="276" class="m" fill="#b5f566">sAA222255hHG#9B&amp;&amp;&amp;B9#GM35AXs;..</text>
+  <text x="73.3" y="296" class="m" fill="#b5f566">iXA22553MHGS##9####SHh5AXr;..</text>
+  <text x="88.9" y="316" class="m" fill="#b5f566">isX253hMHSSS##SSGM32Xsi:..</text>
+  <text x="104.6" y="336" class="m" fill="#b5f566">.isXA533hhhhh35Asr;,..</text>
+  <text x="135.8" y="356" class="m" fill="#b5f566">.:;irrrri;:,..</text>
+  <text x="358.0" y="56" class="m b" fill="#f0f6fc">joaoschramm0</text>
+  <text x="451.8" y="56" class="m" fill="#484f58">@</text>
+  <text x="459.7" y="56" class="m b" fill="#f0f6fc">github</text>
+  <line x1="522" y1="52" x2="798" y2="52" stroke="#484f58" stroke-width="1"/>
+  <text x="358" y="76" class="m" fill="#ffa657">tagline</text>
+  <text x="438" y="76" class="m" fill="#484f58">..........</text>
+  <text x="532.0" y="76" class="m b" fill="#f0f6fc">BEYOND&#160;THE&#160;QUERY.</text>
+  <text x="358" y="96" class="m" fill="#ffa657">role</text>
+  <text x="438" y="96" class="m" fill="#484f58">..........</text>
+  <text x="532.0" y="96" class="m" fill="#c9d1d9">Data&#160;Analyst&#160;@&#160;</text>
+  <text x="649.3" y="96" class="m" fill="#79c0ff">PagBrasil</text>
+  <text x="358" y="116" class="m" fill="#ffa657">domain</text>
+  <text x="438" y="116" class="m" fill="#484f58">..........</text>
+  <text x="532.0" y="116" class="m" fill="#c9d1d9">Fintech&#160;&amp;&#160;Payments</text>
+  <text x="358" y="136" class="m" fill="#ffa657">location</text>
+  <text x="438" y="136" class="m" fill="#484f58">..........</text>
+  <text x="532.0" y="136" class="m" fill="#c9d1d9">Porto&#160;Alegre,&#160;BR</text>
+  <text x="358" y="176" class="m" fill="#ffa657">focus</text>
+  <text x="438" y="176" class="m" fill="#484f58">..........</text>
+  <text x="532.0" y="176" class="m" fill="#c9d1d9">Analytics&#160;Engineering</text>
+  <text x="438" y="196" class="m" fill="#484f58">..........</text>
+  <text x="532.0" y="196" class="m" fill="#c9d1d9">Data&#160;Pipelines&#160;&amp;&#160;Dev&#160;Tools</text>
+  <text x="358" y="216" class="m" fill="#ffa657">langs</text>
+  <text x="438" y="216" class="m" fill="#484f58">..........</text>
+  <text x="532.0" y="216" class="m" fill="#79c0ff">Python</text>
+  <text x="578.9" y="216" class="m" fill="#484f58">&#160;·&#160;</text>
+  <text x="602.4" y="216" class="m" fill="#79c0ff">SQL</text>
+  <text x="625.8" y="216" class="m" fill="#484f58">&#160;·&#160;</text>
+  <text x="649.3" y="216" class="m" fill="#ff7b72">Rust</text>
+  <text x="680.6" y="216" class="m" fill="#484f58">&#160;·&#160;</text>
+  <text x="704.0" y="216" class="m" fill="#d2a8ff">Go</text>
+  <text x="358" y="236" class="m" fill="#ffa657">tools</text>
+  <text x="438" y="236" class="m" fill="#484f58">..........</text>
+  <text x="532.0" y="236" class="m" fill="#c9d1d9">Power&#160;BI&#160;·&#160;Cronicle&#160;·&#160;Git</text>
+  <text x="358" y="256" class="m" fill="#ffa657">now</text>
+  <text x="438" y="256" class="m" fill="#484f58">..........</text>
+  <text x="532.0" y="256" class="m" fill="#c9d1d9">F1&#160;telemetry&#160;&amp;&#160;AI&#160;agents</text>
+  <rect x="358" y="285" width="24" height="13" rx="2" fill="#484f58"/>
+  <rect x="384" y="285" width="24" height="13" rx="2" fill="#ff7b72"/>
+  <rect x="410" y="285" width="24" height="13" rx="2" fill="#b5f566"/>
+  <rect x="436" y="285" width="24" height="13" rx="2" fill="#ffa657"/>
+  <rect x="462" y="285" width="24" height="13" rx="2" fill="#79c0ff"/>
+  <rect x="488" y="285" width="24" height="13" rx="2" fill="#d2a8ff"/>
+  <rect x="514" y="285" width="24" height="13" rx="2" fill="#56d4dd"/>
+  <rect x="540" y="285" width="24" height="13" rx="2" fill="#f0f6fc"/>
+  <text x="358" y="336" class="m" fill="#8b949e">I work with data, write software, and build</text>
+  <text x="358" y="356" class="m" fill="#8b949e">lightweight tools beyond the dashboard.</text>
+  <line x1="20" y1="386" x2="820" y2="386" class="frame"/>
+  <rect x="34" y="377" width="94.2" height="18" fill="#0d1117"/>
+  <text x="42" y="390" class="m" fill="#8b949e">~/projects</text>
+  <rect x="719.6" y="377" width="86.4" height="18" fill="#0d1117"/>
+  <text x="798" y="390" text-anchor="end" class="m" fill="#8b949e">tree -L 2</text>
+  <text x="42" y="414" class="m b" fill="#f0f6fc">~/projects</text>
+  <text x="42.0" y="434" class="m" fill="#484f58">├──&#160;</text>
+  <text x="73.3" y="434" class="m" fill="#b5f566">tools/</text>
+  <text x="42.0" y="454" class="m" fill="#484f58">│&#160;&#160;&#160;├──&#160;</text>
+  <text x="104.6" y="454" class="m u" fill="#79c0ff">mini-clawd</text>
+  <text x="336" y="454" class="m" fill="#484f58">[Rust]</text>
+  <text x="408" y="454" class="m" fill="#8b949e">Floating Windows widget for Claude Code</text>
+  <text x="42.0" y="474" class="m" fill="#484f58">│&#160;&#160;&#160;└──&#160;</text>
+  <text x="104.6" y="474" class="m u" fill="#79c0ff">env-manager</text>
+  <text x="336" y="474" class="m" fill="#484f58">[Go]</text>
+  <text x="408" y="474" class="m" fill="#8b949e">View, edit &amp; switch .env files fast</text>
+  <text x="42.0" y="494" class="m" fill="#484f58">├──&#160;</text>
+  <text x="73.3" y="494" class="m" fill="#b5f566">data/</text>
+  <text x="42.0" y="514" class="m" fill="#484f58">│&#160;&#160;&#160;├──&#160;</text>
+  <text x="104.6" y="514" class="m u" fill="#79c0ff">fintech-brazil-analysis</text>
+  <text x="336" y="514" class="m" fill="#484f58">[Py]</text>
+  <text x="408" y="514" class="m" fill="#8b949e">PIX adoption analysis via BCB open data</text>
+  <text x="42.0" y="534" class="m" fill="#484f58">│&#160;&#160;&#160;├──&#160;</text>
+  <text x="104.6" y="534" class="m b" fill="#f0f6fc">f1-telemetry</text>
+  <text x="336" y="534" class="m" fill="#484f58">[WIP]</text>
+  <text x="408" y="534" class="m" fill="#8b949e">Motorsport telemetry &amp; race eng. replay</text>
+  <text x="42.0" y="554" class="m" fill="#484f58">│&#160;&#160;&#160;└──&#160;</text>
+  <text x="104.6" y="554" class="m u" fill="#79c0ff">el-gato-prompts</text>
+  <text x="336" y="554" class="m" fill="#484f58">[Py]</text>
+  <text x="408" y="554" class="m" fill="#8b949e">yt-dlp + ffmpeg + OCR + Qwen pipeline</text>
+  <text x="42.0" y="574" class="m" fill="#484f58">└──&#160;</text>
+  <text x="73.3" y="574" class="m" fill="#b5f566">web/</text>
+  <text x="42.0" y="594" class="m" fill="#484f58">&#160;&#160;&#160;&#160;└──&#160;</text>
+  <text x="104.6" y="594" class="m u" fill="#79c0ff">intervalo-ufrgs</text>
+  <text x="336" y="594" class="m" fill="#484f58">[5k+]</text>
+  <text x="408" y="594" class="m" fill="#8b949e">Past UFRGS exams with commented solutions</text>
+  <line x1="20" y1="618" x2="820" y2="618" class="frame"/>
+  <rect x="34" y="609" width="78.6" height="18" fill="#0d1117"/>
+  <text x="42" y="622" class="m" fill="#8b949e">workflow</text>
+  <rect x="766.5" y="609" width="39.5" height="18" fill="#0d1117"/>
+  <text x="798" y="622" text-anchor="end" class="m" fill="#8b949e">cat</text>
+  <rect x="72" y="642" width="132" height="34" rx="2" fill="none" stroke="#484f58" stroke-width="1"/>
+  <text x="138.0" y="663" text-anchor="middle" class="m" fill="#b5f566">INGEST</text>
+  <line x1="214" y1="659.0" x2="248" y2="659.0" stroke="#484f58" stroke-width="1"/>
+  <polygon points="248,655.5 254,659.0 248,662.5" fill="#484f58"/>
+  <rect x="260" y="642" width="132" height="34" rx="2" fill="none" stroke="#484f58" stroke-width="1"/>
+  <text x="326.0" y="663" text-anchor="middle" class="m" fill="#b5f566">MODEL</text>
+  <line x1="402" y1="659.0" x2="436" y2="659.0" stroke="#484f58" stroke-width="1"/>
+  <polygon points="436,655.5 442,659.0 436,662.5" fill="#484f58"/>
+  <rect x="448" y="642" width="132" height="34" rx="2" fill="none" stroke="#484f58" stroke-width="1"/>
+  <text x="514.0" y="663" text-anchor="middle" class="m" fill="#b5f566">ANALYZE</text>
+  <line x1="590" y1="659.0" x2="624" y2="659.0" stroke="#484f58" stroke-width="1"/>
+  <polygon points="624,655.5 630,659.0 624,662.5" fill="#484f58"/>
+  <rect x="636" y="642" width="132" height="34" rx="2" fill="none" stroke="#484f58" stroke-width="1"/>
+  <text x="702.0" y="663" text-anchor="middle" class="m b" fill="#f0f6fc">BUILD</text>
+  <rect x="34" y="701" width="346.4" height="18" fill="#0d1117"/>
+  <text x="42.0" y="714" class="m" fill="#b5f566">joaoschramm0@poa</text>
+  <text x="167.1" y="714" class="m" fill="#484f58">:~$</text>
+  <text x="190.6" y="714" class="m" fill="#8b949e">&#160;query.&#160;build.&#160;iterate_</text>
+  <rect x="610.1" y="701" width="195.9" height="18" fill="#0d1117"/>
+  <text x="798" y="714" text-anchor="end" class="m" fill="#8b949e">github.com/joaoschramm0</text>
+</svg>
